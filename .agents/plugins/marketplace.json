@@ -1,0 +1,12 @@
+{
+  "name": "reconloop",
+  "interface": { "displayName": "ReconLoop" },
+  "plugins": [
+    {
+      "name": "reconloop",
+      "source": { "source": "local", "path": "./plugins/reconloop" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

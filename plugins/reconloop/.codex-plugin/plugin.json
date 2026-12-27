@@ -1,0 +1,12 @@
+{
+  "name": "reconloop",
+  "version": "2.0.0",
+  "description": "Reads the pins in your ReconLoop browser extension and marks them as fixed.",
+  "author": { "name": "ReconLoop" },
+  "license": "MIT",
+  "repository": "https://github.com/reconloop/agents",
+  "homepage": "https://reconloop.com",
+  "skills": "./skills/",
+  "mcpServers": "./codex.mcp.json",
+  "interface": { "displayName": "ReconLoop", "shortDescription": "Fix the feedback pinned to your pages", "developerName": "ReconLoop", "category": "Productivity" }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "reconloop",
+  "owner": { "name": "ReconLoop", "email": "hello@reconloop.com" },
+  "description": "Fix the feedback that was pinned to your pages.",
+  "plugins": [{ "name": "reconloop", "source": "./plugins/reconloop", "description": "Reads the pins in your ReconLoop browser extension and marks them as fixed." }]
+}

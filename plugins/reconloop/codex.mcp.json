@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "reconloop": { "command": "node", "args": ["./local-agent.mjs"], "cwd": "." }
+  }
+}
